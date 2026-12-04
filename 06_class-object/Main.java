@@ -9,11 +9,16 @@ class Profile {
         System.out.println("Email: " + email );
         System.out.println("Age: " + age );
     }
-
 }
 
-public class UserProfile {
+public class Main {
     public static void main(String[] args){
+        Profile user = new Profile();
 
+        user.userName = "Sawom ";
+        user.email = "asawom250@gmail.com";
+        user.age = 28;
+
+        user.displayProfile();
     }
 }
