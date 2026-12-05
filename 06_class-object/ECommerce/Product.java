@@ -2,13 +2,12 @@ package ECommerce;
 
 public class Product {
     String productName;
-    double price;
-    double stockQuantity, bill;
+    double price, stockQuantity, bill;
 
-    Product(String pName, double p_price, double quantity){
-        productName = pName;
-        price = p_price;
-        stockQuantity = quantity;
+    Product(String productName, double price, double stockQuantity){
+        this.productName = productName;
+        this.price = price;
+        this.stockQuantity = stockQuantity;
     }
 
     void buyProduct(int orderedQuantity){
@@ -34,7 +33,5 @@ public class Product {
         System.out.println("StockQuantity " + stockQuantity);
         System.out.println("Present Quantity: " + stockQuantity);
     }
-
-
 
 }
